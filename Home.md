@@ -1,7 +1,7 @@
 Welcome to the PERTY wiki!
 
 Resources:
-GitHub Projects
-GitHub Wiki
-https://app.zenhub.com
-perty-group.slack.com
+1. GitHub Projects
+1. GitHub Wiki
+1. https://app.zenhub.com
+1. perty-group.slack.com
